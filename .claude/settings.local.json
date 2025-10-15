@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "SlashCommand(/sc:task \"act-corp-kanban 프로젝트의 완전한 PDR (Product Requirements Document)을 작성해주세요. 다음 내용을 포함해야 합니다:\n\n## 필수 포함 내용:\n\n1. **프로젝트 개요**\n   - 프로젝트 이름, 목적, 비전\n   - 주요 스테이크홀더\n   - 비즈니스 가치\n\n2. **현재 구현 상태 분석**\n   - 완료된 기능 목록 (상세)\n   - 기술 스택\n   - 아키텍처 개요\n\n3. **기능 요구사항**\n   - 이미 구현된 기능 (Completed Features)\n   - 계획된/미구현 기능 (Planned Features)\n   - 우선순위별 분류 (P0/P1/P2/P3)\n\n4. **비기능 요구사항**\n   - 성능\n   - 보안\n   - 접근성\n   - 확장성\n\n5. **사용자 스토리**\n   - 주요 사용자 페르소나\n   - 각 페르소나별 사용 시나리오\n\n6. **기술적 제약사항**\n   - 현재 기술 스택의 한계\n   - 의존성 및 통합 요구사항\n\n7. **향후 로드맵**\n   - Phase별 개발 계획\n   - 각 Phase의 목표와 산출물\n\n프로젝트 파일들을 분석하여 정확하고 상세한 PDR을 작성해주세요.\")",
+      "SlashCommand(/sc:task:*)",
+      "Bash(npm install:*)",
+      "mcp__serena__list_dir",
+      "mcp__serena__activate_project",
+      "mcp__serena__read_memory",
+      "mcp__serena__search_for_pattern",
+      "mcp__serena__think_about_collected_information",
+      "Bash(if [ -d \"app/corporations\" ])",
+      "Bash(then ls \"app/corporations\")",
+      "Bash(else echo \"corporations directory not found\")",
+      "Bash(fi)",
+      "Bash(then rmdir \"app/corporations\")",
+      "Bash(else echo \"corporations directory not empty or not exists\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
